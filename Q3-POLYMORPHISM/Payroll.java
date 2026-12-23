@@ -24,7 +24,7 @@ public class Payroll {
         if (e instanceof HourlyEmployee h) {
             return e.getName() + " worked " + h.getHoursWorked() + " hours.";
         } else if (e instanceof CommissionEmployee c) {
-            return String.format(Locale.US, "%s sold GHS %.2f.", e.getName(), c.getSalesTotal());
+            return String.format(Locale.US,"%s sold GHS %.2f.", e.getName(), c.getSalesTotal());
         } else {
             return e.getName() + " is on a fixed amount.";
         }
